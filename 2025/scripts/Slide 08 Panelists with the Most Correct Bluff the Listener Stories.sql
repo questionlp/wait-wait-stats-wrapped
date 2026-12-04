@@ -1,4 +1,4 @@
--- Copyright (c) 2025 Linh Pham
+-- Copyright (c) 2024-2025 Linh Pham
 -- wait-wait-stats-wrapped is released under the terms of the MIT License
 -- SPDX-License-Identifier: MIT
 --
