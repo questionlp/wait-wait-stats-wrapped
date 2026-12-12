@@ -10,6 +10,7 @@ The following applications and tools were used to create the resulting presentat
 
 * [LibreOffice Impress](https://www.libreoffice.org/) is used to create, edit and export the presentation files
 * [ImageMagick](https://github.com/ImageMagick/ImageMagick) `magick` or [Poppler](https://poppler.freedesktop.org/) `pdftoppm` is used to convert each page of the presentation PDF files into individual PNG files
+  * For the 2026 Recap, `magick` was replaced with `pdftoppm` due issues encounted with either ImageMagick or Ghostscript versions used by Fedora Workstation 45
 * [ExifTool](https://exiftool.org/) is used to add the copyright information to the PNG files
 
 ## Licenses and Acknowledgements
