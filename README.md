@@ -1,8 +1,16 @@
-# Wait Wait Stats Wrapped
+# Wait Wait Stats Recap and Wrapped
 
-This repository contains database scripts, data output, presentation file(s), and exported graphics files related to "Wait Wait Stats Wrapped".
+This repository contains database scripts, data output, presentation file(s), and exported graphics files related to "Wait Wait Stats Recap" and "Wait Wait Stats Wrapped".
 
 **Note:** The authoritative version of this repository now resides on Codeberg as [wait-wait-stats-wrapped](https://codeberg.org/qlp/wait-wait-stats-wrapped) and mirrors changes to GitHub. Going forward, issues and pull requests should be created on Codeberg rather than GitHub.
+
+## Tools Used to Create Files
+
+The following applications and tools were used to create the resulting presentation and image files.
+
+* [LibreOffice Impress](https://www.libreoffice.org/) is used to create, edit and export the presentation files
+* [ImageMagick](https://github.com/ImageMagick/ImageMagick) `magick` or [Poppler](https://poppler.freedesktop.org/) `pdftoppm` is used to convert each page of the presentation PDF files into individual PNG files
+* [ExifTool](https://exiftool.org/) is used to add the copyright information to the PNG files
 
 ## Licenses and Acknowledgements
 
