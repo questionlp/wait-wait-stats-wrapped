@@ -1,4 +1,4 @@
-# Wait Wait Stats Recap and Wrapped
+# Wait Wait Stats Recap Project
 
 This repository contains database scripts, data output, presentation file(s), and exported graphics files related to "Wait Wait Stats Recap" and "Wait Wait Stats Wrapped".
 
